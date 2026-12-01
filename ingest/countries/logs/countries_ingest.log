@@ -1,7 +1,7 @@
 [COUNTRIES]
-[INFO] Downloading iso_3166-1.json from https://salsa.debian.org/iso-codes-team/iso-codes/-/raw/53b1c294240bcfb7429bbc225b9caeb9bf2128b3/data/iso_3166-1.json
+[INFO] Downloading iso_3166-1.json from https://salsa.debian.org/iso-codes-team/iso-codes/-/raw/2f6ebac409ce6b6b66c447a3cdd886250c947970/data/iso_3166-1.json
 [INFO] Downloaded and updated iso_3166-1.json
-[INFO] Downloading iso_3166-3.json from https://salsa.debian.org/iso-codes-team/iso-codes/-/raw/53b1c294240bcfb7429bbc225b9caeb9bf2128b3/data/iso_3166-3.json
+[INFO] Downloading iso_3166-3.json from https://salsa.debian.org/iso-codes-team/iso-codes/-/raw/2f6ebac409ce6b6b66c447a3cdd886250c947970/data/iso_3166-3.json
 [INFO] Downloaded and updated iso_3166-3.json
 [INFO] Downloading geonamesInfo.txt from https://download.geonames.org/export/dump/countryInfo.txt
 [INFO] Downloaded and updated geonamesInfo.txt
@@ -14,8 +14,9 @@
 [INFO] Merging GeoNames countries...
 [INFO] country not in ISO 3166-1, added from GeoNames: XK (Kosovo)
 [INFO] Querying Wikidata for country names...
-[INFO] Wikidata country names changed since the last promoted build: 1 changed, 0 added, 0 removed
+[INFO] Wikidata country names changed since the last promoted build: 34 changed, 1 added, 0 removed
 [INFO] Merging Wikidata country names...
+[WARN] blocklist entries that no longer block a Wikidata name, safe to remove from name_blocklist.json: XK 'KV'
 [INFO] MF: dropped aliases shared with another country: Saint Martin, Saint-Martin, St Martin, St. Martin
 [INFO] SX: dropped aliases shared with another country: Saint Martin, St Martin
 [INFO] Placing countries in macroregions...

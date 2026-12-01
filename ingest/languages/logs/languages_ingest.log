@@ -1,5 +1,5 @@
 [LANGUAGES]
-[INFO] Downloading iso_639-3.json from https://salsa.debian.org/iso-codes-team/iso-codes/-/raw/53b1c294240bcfb7429bbc225b9caeb9bf2128b3/data/iso_639-3.json
+[INFO] Downloading iso_639-3.json from https://salsa.debian.org/iso-codes-team/iso-codes/-/raw/2f6ebac409ce6b6b66c447a3cdd886250c947970/data/iso_639-3.json
 [INFO] Downloaded and updated iso_639-3.json
 [INFO] Downloading cldr_language_names_en.json from https://raw.githubusercontent.com/unicode-org/cldr-json/7d2b9cb11cec08f4d333ad73209deb3df0711c3b/cldr-json/cldr-localenames-full/main/en/languages.json
 [INFO] Downloaded and updated cldr_language_names_en.json

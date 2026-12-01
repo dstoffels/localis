@@ -6,14 +6,4 @@
 [INFO] Building languages
 [INFO] Building countries
 [INFO] Building subdivisions
-[INFO] Building cities
-[INFO] Checking the staged build
-[INFO] Checking the data stats of the staged build (ingest/staging/data)...
-[INFO] The staged build's data stats reconcile: 297,335 records across 7 registries
-[INFO] Recording the data changes in the changelog
-[INFO] Promoting the build
-[INFO] Regenerating the data stats and docs
-[INFO] Computing the data stats of the shipped data (src/localis/data)...
-[INFO] Wrote tests/analysis/data_stats.json: 297,335 records across 7 registries
-[INFO] Filled the stat markers in README.md, docs/methodology.md, docs/dev.md
-[INFO] Pipeline succeeded: build promoted
+[WARN] Pipeline stopped while building subdivisions: orphans await the resolve-subdivisions skill (see the subdivisions log); nothing promoted
