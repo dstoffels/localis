@@ -3,18 +3,18 @@
 [INFO] Downloaded and updated admin1CodesASCII.txt
 [INFO] Downloading admin2Codes.txt from https://download.geonames.org/export/dump/admin2Codes.txt
 [INFO] Downloaded and updated admin2Codes.txt
-[INFO] Downloading iso_3166-2.json from https://salsa.debian.org/iso-codes-team/iso-codes/-/raw/2f6ebac409ce6b6b66c447a3cdd886250c947970/data/iso_3166-2.json
+[INFO] Downloading iso_3166-2.json from https://salsa.debian.org/iso-codes-team/iso-codes/-/raw/5f42254f724fbeb3e67fbd4f6e91db6a437a501f/data/iso_3166-2.json
 [INFO] Downloaded and updated iso_3166-2.json
 [INFO] Querying Wikidata for ISO/GeoNames crosswalk...
-[INFO] Wikidata crosswalk is missing 8 committed keys, querying again to confirm
-[WARN] confirmed 8 Wikidata crosswalk entries removed on Wikidata: C4833, C4866, GR-E, GZZ, MA-TNG, SL, VI, WBK
-[INFO] Wikidata crosswalk changed since the last promoted build: 0 changed, 46 added, 8 removed
+[INFO] Wikidata crosswalk is missing 9 committed keys, querying again to confirm
+[WARN] confirmed 9 Wikidata crosswalk entries removed on Wikidata: C4833, C4866, GR-E, GZZ, IT-TO, MA-TNG, SL, VI, WBK
+[INFO] Wikidata crosswalk changed since the last promoted build: 1 changed, 79 added, 9 removed
 [INFO] Loading GeoNames subdivisions...
 [INFO] Merging GeoNames alternate names into subdivision aliases...
-[INFO] Enriched 20312 GeoNames subdivisions with alternate names
+[INFO] Enriched 20331 GeoNames subdivisions with alternate names
 [INFO] Loading ISO subdivisions...
 [INFO] resolved 344/4997 subdivisions from skill decisions, 0 stale, 0 contested
-[INFO] resolved 4335/4653 subdivisions from Wikidata crosswalk, 0 held back as changed
+[INFO] resolved 4342/4653 subdivisions from Wikidata crosswalk, 0 held back as changed
 [INFO] bypassed IE-C 'Connaught' merged into its GeoNames twin IE.C 'Connacht'
 [INFO] bypassed IE-L 'Leinster' merged into its GeoNames twin IE.L 'Leinster'
 [INFO] bypassed IE-M 'Munster' merged into its GeoNames twin IE.M 'Munster'
@@ -44,9 +44,11 @@
 [INFO] Attempting to merge ISO to GeoNames subdivisions...
 [WARN] GR-E 'Thessalía' unmerged: closest was GR.ESYE14 'Thessaly' (82/85)
 [WARN] IT-SU 'Sud Sardegna' unmerged: closest was IT.15.EN 'Enna' (47/85)
+[WARN] IT-TO 'Torino' unmerged: closest was IT.14.VS 'Medio Campidano' (29/85)
 [INFO] merged MK-211 'Štip' -> MK.98 'Shtip' (89/75)
+[WARN] MT-26 'Marsa' unmerged: closest was MT.NOR 'Northern' (40/80)
 [INFO] merged UZ-TK 'Toshkent' -> UZ.13 'Tashkent' (88/80)
-[INFO] Merged 311/318 ISO subdivisions
+[INFO] Merged 302/311 ISO subdivisions
 [INFO] 5 added as-is, their countries have no GeoNames subdivisions: SG-01, SG-02, SG-03, SG-04, SG-05
-[INFO] 2 subdivisions orphaned (no_candidates=0, no_matches=2, ambiguity=0, low_margin=0, wikidata_conflict=0, stale_decision=0, contested_decision=0, new_candidate=0, wikidata_changed=0, grouping_twin=0)
-[WARN] BLOCKED: 2 active orphan(s) in resolution_map.json (no_candidates=0, no_matches=2, ambiguity=0, low_margin=0, wikidata_conflict=0, stale_decision=0, contested_decision=0, new_candidate=0, wikidata_changed=0, grouping_twin=0); run the resolve-subdivisions skill first
+[INFO] 4 subdivisions orphaned (no_candidates=0, no_matches=4, ambiguity=0, low_margin=0, wikidata_conflict=0, stale_decision=0, contested_decision=0, new_candidate=0, wikidata_changed=0, grouping_twin=0)
+[WARN] BLOCKED: 4 active orphan(s) in resolution_map.json (no_candidates=0, no_matches=4, ambiguity=0, low_margin=0, wikidata_conflict=0, stale_decision=0, contested_decision=0, new_candidate=0, wikidata_changed=0, grouping_twin=0); run the resolve-subdivisions skill first

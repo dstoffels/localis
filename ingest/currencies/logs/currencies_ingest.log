@@ -1,6 +1,6 @@
 [CURRENCIES]
-[INFO] Using iso-codes main at 2f6ebac409ce6b6b66c447a3cdd886250c947970
-[INFO] Downloading iso_4217.json from https://salsa.debian.org/iso-codes-team/iso-codes/-/raw/2f6ebac409ce6b6b66c447a3cdd886250c947970/data/iso_4217.json
+[INFO] Using iso-codes main at 5f42254f724fbeb3e67fbd4f6e91db6a437a501f
+[INFO] Downloading iso_4217.json from https://salsa.debian.org/iso-codes-team/iso-codes/-/raw/5f42254f724fbeb3e67fbd4f6e91db6a437a501f/data/iso_4217.json
 [INFO] Downloaded and updated iso_4217.json
 [INFO] Loading ISO 4217 currencies...
 [INFO] Dumping 178 currencies...
